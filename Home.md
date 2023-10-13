@@ -1,5 +1,10 @@
 Welcome to the Segmentation wiki!
 
+
+https://github.com/feldmangn/bdcn
+https://github.com/feldmangn/hed
+
+
 Below is a comparison of the same image through different 2D segmentation models
 Original, PiDiNet,BDCN, Dexined, HED
 ![unknown](https://github.com/feldmangn/Segmentation/assets/95406069/cf58c51d-98c3-4020-bc8c-f126a49f9973)
