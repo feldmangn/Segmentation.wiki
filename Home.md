@@ -26,3 +26,15 @@ Original, PiDiNet,BDCN, Dexined, HED
 
 
 
+
+
+Deep Learning Model | Chamber | Cropped Chamber | Particles
+-- | -- | -- | --
+PiDiNet | 0.000179 | 0.000167 | 0.00661
+DexiNed | -0.21645 | -0.000638 | -0.002736
+BDCN | -0.24122 | 0.0026416 | 0.0011212
+HED | -0.08236 | -0.001059 | 0.0013275
+
+
+<br class="Apple-interchange-newline">
+
