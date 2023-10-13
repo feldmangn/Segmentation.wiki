@@ -10,3 +10,9 @@ Original, PiDiNet,BDCN, Dexined, HED
 ![unknown](https://github.com/feldmangn/Segmentation/assets/95406069/23a344b0-c3d7-411f-89a4-2b971e9f5e6b)
 
 
+
+![unknown](https://github.com/feldmangn/Segmentation/assets/95406069/b4c9408a-b094-480d-8124-927f0dd085de)
+![unknown](https://github.com/feldmangn/Segmentation/assets/95406069/dda62abc-0340-4f49-991c-2285c8e0633c)
+![unknown](https://github.com/feldmangn/Segmentation/assets/95406069/e4b53eb9-9ad2-4ae0-8aac-13d6a8ae5bfc)
+![unknown](https://github.com/feldmangn/Segmentation/assets/95406069/bc8c7550-dac2-4d14-a24f-e24dbe50668d)
+![unknown](https://github.com/feldmangn/Segmentation/assets/95406069/4718f884-8ec6-4e04-a35a-c55e3db9e1a8)
